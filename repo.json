@@ -117,17 +117,17 @@
     "CanUnloadAsync": false,
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1885.16/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1933.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1933.7/latest.zip",
     "DownloadLinkUpdate": "https://github.com/PandaCakes12321/SlappyGrabby/releases/download/v0.1.1885.16/latest.zip",
-    "LastUpdate": "1798317955",
-    "TestingAssemblyVersion": "0.1.1933.8",
+    "LastUpdate": "1798311627",
+    "TestingAssemblyVersion": "0.1.1933.7",
     "TestingDalamudApiLevel": 15
   },
   {
     "Author": "Luci_xiv",
     "Name": "Plappy4ALL",
     "InternalName": "Plappy4ALL",
-    "AssemblyVersion": "1.0.3.0",
+    "AssemblyVersion": "1.0.2.0",
     "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
     "Punchline": "Even lalafells Fuck the Anti's",
     "RepoUrl": "https://github.com/PandaCakes12321/DePandasPlaybox",
@@ -146,10 +146,10 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.3.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.3.0/latest.zip",
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798317955"
+    "LastUpdate": "1798308233"
   }
 ]
