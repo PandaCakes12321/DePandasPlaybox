@@ -122,5 +122,34 @@
     "LastUpdate": "1798242890",
     "TestingAssemblyVersion": "0.1.1885.18",
     "TestingDalamudApiLevel": 15
+  },
+  {
+    "Author": "Luci_xiv",
+    "Name": "Plappy4ALL",
+    "InternalName": "Plappy4ALL",
+    "AssemblyVersion": "1.0.1.0",
+    "Description": "Finds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time. Even lalafells Fuck the Anti's",
+    "Punchline": "A library of partner animations that plays them on everyone taking part.",
+    "RepoUrl": "https://github.com/PandaCakes12321/DePandasPlaybox",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "social",
+      "utility"
+    ],
+    "Tags": [
+      "animation",
+      "emote",
+      "partner",
+      "pair",
+      "penumbra"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.1.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.1.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1798274956"
   }
 ]
