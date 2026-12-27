@@ -1,21 +1,21 @@
 namespace Plappy4ALL.Library;
 
 /// <summary>
-/// Plappy4ALL's internal name is "Plappy", the one every Slappy looks for; it was "Plappy4ALL" before 1.0.4, and Dalamud keeps settings by that
-/// name. This brings them over, once. The old ones stay as they are, and what the original Plappy left under the name is put aside. No game
-/// access: the offline tests compile this file.
+/// The testing builds 1.0.4.0 to 1.0.5.0 had the internal name "Plappy", and Dalamud keeps settings by that name. This brings theirs over, once.
+/// Those stay as they are, and what was here before is put aside. The original Plappy has the same name: only a folder with the mark those builds
+/// left is taken for theirs. No game access: the offline tests compile this file.
 /// </summary>
 internal static class OldHome
 {
-    public const string OldName = "Plappy4ALL", Name = "Plappy", Aside = "Plappy-original";
-    private const string Done = "moved-from-plappy4all";
+    public const string OldName = "Plappy", Name = "Plappy4ALL", Aside = "Plappy4ALL-before-testing";
+    private const string Done = "moved-from-plappy", Ours = "moved-from-plappy4all";
 
     /// <summary>Brings them over within Dalamud's folder of plugin settings; whether there was something to bring. Throws when it couldn't: the next start tries again.</summary>
     public static bool Move(string root)
     {
         string At(string name) => Path.Combine(root, name);
         var done = Path.Combine(At(Name), Done);
-        if (File.Exists(done) || !Directory.Exists(At(OldName)) && !File.Exists(At(OldName + ".json")))
+        if (File.Exists(done) || !File.Exists(Path.Combine(At(OldName), Ours)))
             return false;
         // Complete only once it has its final name, so a try that broke off doesn't pass for it.
         if (!Directory.Exists(At(Aside)) && (File.Exists(At(Name + ".json")) || Directory.Exists(At(Name)) && Directory.EnumerateFileSystemEntries(At(Name)).Any()))
@@ -37,7 +37,7 @@ internal static class OldHome
             foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories))
             {
                 var local = Path.GetRelativePath(from, file);
-                if (local == "diagnostics.log")
+                if (local is "diagnostics.log" or Ours)
                     continue;
                 var to = Path.Combine(folder, local);
                 Directory.CreateDirectory(Path.GetDirectoryName(to)!);

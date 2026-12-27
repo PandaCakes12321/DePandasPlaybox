@@ -54,7 +54,7 @@ public sealed class Plugin : IDalamudPlugin
         if (OldOneRuns)
         {
             TellTwice();
-            throw new InvalidOperationException("The old Plappy4ALL is still running. Turn it off, then turn this one on.");
+            throw new InvalidOperationException("The separate testing Plappy4ALL is still running. Turn it off, then turn this one on.");
         }
         var moved = OldHome.Move(pi.ConfigDirectory.Parent!.FullName);
         diagnostics = new DiagnosticFile(pi.ConfigDirectory.FullName, log);
@@ -62,7 +62,7 @@ public sealed class Plugin : IDalamudPlugin
         try
         {
             if (moved)
-                Info("[Plappy4ALL] Settings and library brought over from before the internal name changed.");
+                Info("[Plappy4ALL] Settings and library brought over from the separate testing build.");
             Info("[Plappy4ALL] Startup: loading configuration.");
             var config = pi.GetPluginConfig() as Configuration ?? new Configuration();
             var folder = pi.ConfigDirectory.FullName;
@@ -167,13 +167,13 @@ public sealed class Plugin : IDalamudPlugin
         }
     }
 
-    /// <summary>Whether the plugin runs under its old internal name too: both would answer the same invitations and commands.</summary>
-    private bool OldOneRuns => pi.InstalledPlugins.Any(plugin => plugin is { InternalName: OldHome.OldName, IsLoaded: true });
+    /// <summary>Whether a testing build with the other internal name runs too: both would answer the same invitations and commands. The original Plappy shares that name, not the shown one.</summary>
+    private bool OldOneRuns => pi.InstalledPlugins.Any(plugin => plugin is { InternalName: OldHome.OldName, Name: "Plappy4ALL", IsLoaded: true });
 
     private void TellTwice()
     {
         toldTwice = true;
-        notifications.AddNotification(new Notification { Title = "Plappy4ALL", Content = "Two Plappy4ALLs are turned on. Turn the old one off in the plugin installer, then turn this one off and on again. Your library comes along.", Type = NotificationType.Warning, InitialDuration = TimeSpan.FromSeconds(30) });
+        notifications.AddNotification(new Notification { Title = "Plappy4ALL", Content = "Two Plappy4ALLs are turned on. Turn the separate testing one off in the plugin installer, then turn this one off and on again. Your library comes along.", Type = NotificationType.Warning, InitialDuration = TimeSpan.FromSeconds(30) });
     }
 
     /// <summary>For someone who only said yes at Slappy's prompt, and has no window of Plappy4ALL's open to read it in.</summary>

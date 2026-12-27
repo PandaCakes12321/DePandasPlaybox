@@ -3,9 +3,9 @@
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
     <PropertyGroup>
         <Authors>Luci_xiv</Authors>
-        <Version>1.0.5.0</Version>
-        <!-- The internal name, which every Slappy looks for. People see the manifest's: Plappy4ALL. -->
-        <AssemblyName>Plappy</AssemblyName>
+        <Version>1.0.5.1</Version>
+        <!-- The internal name: the same for stable and testing, so both are one entry in the plugin installer. -->
+        <AssemblyName>Plappy4ALL</AssemblyName>
         <RootNamespace>Plappy4ALL</RootNamespace>
         <Description>A library of partner animations that plays them on everyone taking part.</Description>
         <Nullable>enable</Nullable>

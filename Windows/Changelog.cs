@@ -18,6 +18,7 @@ internal static class Changelog
             Highlight("Partners Plappy4ALL adds to GPose can be dressed and edited in Glamourer: each is someone of their own, with all your mods to wear. Before, they lost their mods, or changed along with you."),
             Highlight("Each role has a DPS choice beside who plays it: Auto, Gives, Receives or No DPS. Who gives gets the nearest hole."),
             Highlight("Dom and Sub in an animation's name count: where the animation leaves it open, the Dom starts the DPS in the nearest hole. The roles show which one they are."),
+            Entry("Testing and stable are one plugin again: right-click Plappy4ALL in the plugin installer to receive testing versions. Turn the separate testing one off first; its settings and library come along."),
         ]),
         new("1.0.4",
         [
