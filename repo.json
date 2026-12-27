@@ -148,9 +148,38 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.2.0/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1798308233"
+  },
+  {
+    "Author": "Luci_xiv",
+    "Name": "Plappy4ALL (testing)",
+    "InternalName": "Plappy",
+    "AssemblyVersion": "1.0.5.0",
+    "Description": "Testing build. Turn the normal Plappy4ALL off first: this one installs separately and copies its settings over.\n\nFinds the partner animations in your Penumbra mods, shows them with previews, favourites and categories, and plays one on you and your partners: lined up and in time.",
+    "Punchline": "Even lalafells Fuck the Anti's",
+    "RepoUrl": "https://github.com/PandaCakes12321/DePandasPlaybox",
+    "ApplicableVersion": "any",
+    "CategoryTags": [
+      "social",
+      "utility"
+    ],
+    "Tags": [
+      "animation",
+      "emote",
+      "partner",
+      "pair",
+      "penumbra"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": true,
+    "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-testing-v1.0.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-testing-v1.0.5.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-testing-v1.0.5.0/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798308233",
+    "LastUpdate": "1798400000",
     "TestingAssemblyVersion": "1.0.5.0",
     "TestingDalamudApiLevel": 15
   }
