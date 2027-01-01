@@ -177,10 +177,10 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.5.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.5.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.5.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/PandaCakes12321/DePandasPlaybox/releases/download/plappy4all-v1.0.5.12/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798560087",
-    "TestingAssemblyVersion": "1.0.5.6",
+    "LastUpdate": "1798797330",
+    "TestingAssemblyVersion": "1.0.5.12",
     "TestingDalamudApiLevel": 15
   }
 ]
